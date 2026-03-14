@@ -1,0 +1,15 @@
+../usb/host/class/usb_host_phdc.c:172:13:USB_HostPhdcControlPipeCallback	40	static
+../usb/host/class/usb_host_phdc.c:209:13:USB_HostPhdcSetClearFeatureEndpointHaltCallback	48	static
+../usb/host/class/usb_host_phdc.c:265:13:USB_HostPhdcInterruptPipeCallback	40	static
+../usb/host/class/usb_host_phdc.c:298:13:USB_HostPhdcBulkInPipeCallback	64	static
+../usb/host/class/usb_host_phdc.c:405:13:USB_HostPhdcBulkOutPipeCallback	40	static
+../usb/host/class/usb_host_phdc.c:438:21:USB_HostPhdcOpenInterface	48	static
+../usb/host/class/usb_host_phdc.c:585:13:USB_HostPhdcSetInterfaceCallback	40	static
+../usb/host/class/usb_host_phdc.c:624:14:USB_HostPhdcSetInterface	48	static
+../usb/host/class/usb_host_phdc.c:738:14:USB_HostPhdcInit	32	static
+../usb/host/class/usb_host_phdc.c:772:14:USB_HostPhdcDeinit	24	static
+../usb/host/class/usb_host_phdc.c:886:14:USB_HostPhdcRecv	48	static
+../usb/host/class/usb_host_phdc.c:983:14:USB_HostPhdcSend	48	static
+../usb/host/class/usb_host_phdc.c:1106:14:USB_HostPhdcSendControlRequest	40	static
+../usb/host/class/usb_host_phdc.c:1196:14:USB_HostPhdcSetClearFeatureEndpointHalt	32	static
+../usb/host/class/usb_host_phdc.c:1257:16:USB_HostPhdcGetEndpointInformation	24	static

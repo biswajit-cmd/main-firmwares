@@ -1,0 +1,17 @@
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common_arm.h:579:24:DisableGlobalIRQ	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common_arm.h:606:20:EnableGlobalIRQ	24	static
+../component/serial_manager/fsl_component_serial_manager.c:398:32:SerialManager_StartWriting	32	static
+../component/serial_manager/fsl_component_serial_manager.c:453:32:SerialManager_StartReading	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1182:32:SerialManager_Write	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1199:32:SerialManager_Read	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1217:25:SerialManager_Init	24	static
+../component/serial_manager/fsl_component_serial_manager.c:1404:25:SerialManager_Deinit	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1482:25:SerialManager_OpenWriteHandle	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1519:25:SerialManager_CloseWriteHandle	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1550:25:SerialManager_OpenReadHandle	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1590:25:SerialManager_CloseReadHandle	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1619:25:SerialManager_WriteBlocking	24	static
+../component/serial_manager/fsl_component_serial_manager.c:1628:25:SerialManager_ReadBlocking	24	static
+../component/serial_manager/fsl_component_serial_manager.c:1871:25:SerialManager_EnterLowpower	24	static
+../component/serial_manager/fsl_component_serial_manager.c:1918:25:SerialManager_ExitLowpower	24	static
+../component/serial_manager/fsl_component_serial_manager.c:1972:6:SerialManager_SetLowpowerCriticalCb	16	static

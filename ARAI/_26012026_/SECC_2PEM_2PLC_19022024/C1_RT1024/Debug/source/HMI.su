@@ -1,0 +1,6 @@
+../source/HMI.c:38:6:reset_receive_buffer4	16	static
+../source/HMI.c:44:6:hmi_callback_function	24	static
+../source/HMI.c:53:6:switchhmimessage_comm_successful	16	static
+../source/HMI.c:686:6:hmi_parameter_send_receive	32	static
+../source/HMI.c:1463:6:hmifunc	32	static
+../source/HMI.c:1720:10:time_measure	24	static

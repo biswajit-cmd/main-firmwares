@@ -1,0 +1,86 @@
+D:\Workspace\Final DC Charger Code R&D\montra ev\_26012026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/core_cm7.h:1911:22:__NVIC_EnableIRQ	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\_26012026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/core_cm7.h:1949:22:__NVIC_DisableIRQ	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\_26012026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/core_cm7.h:2165:34:__NVIC_SystemReset	4	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\_26012026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common_arm.h:499:24:EnableIRQ	24	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\_26012026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common_arm.h:543:24:DisableIRQ	24	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\_26012026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_gpio.h:176:24:GPIO_PinRead	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\_26012026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_pit.h:159:20:PIT_EnableInterrupts	24	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\_26012026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_pit.h:172:20:PIT_DisableInterrupts	24	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\_26012026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_pit.h:220:20:PIT_ClearStatusFlags	24	static
+../source/C1_RT1024.c:445:5:main	24	static
+../source/C1_RT1024.c:736:6:Delay	16	static
+../source/C1_RT1024.c:759:6:Delay2	16	static
+../source/C1_RT1024.c:782:6:Delay3	16	static
+../source/C1_RT1024.c:805:6:Delay4	16	static
+../source/C1_RT1024.c:828:6:Delay5	16	static
+../source/C1_RT1024.c:851:6:Delay6	16	static
+../source/C1_RT1024.c:874:6:Delay7	16	static
+../source/C1_RT1024.c:897:6:Delay8	16	static
+../source/C1_RT1024.c:920:6:Delay9	16	static
+../source/C1_RT1024.c:943:6:Delay10	16	static
+../source/C1_RT1024.c:966:6:Delay11	16	static
+../source/C1_RT1024.c:989:6:Delay31	16	static
+../source/C1_RT1024.c:1012:6:Delay30	16	static
+../source/C1_RT1024.c:1035:6:Delay29	16	static
+../source/C1_RT1024.c:1058:6:Delay28	16	static
+../source/C1_RT1024.c:1081:6:Delay27	16	static
+../source/C1_RT1024.c:1104:6:Delay26	16	static
+../source/C1_RT1024.c:1127:6:Delay25	16	static
+../source/C1_RT1024.c:1150:6:Delay24	16	static
+../source/C1_RT1024.c:1173:6:Delay23	16	static
+../source/C1_RT1024.c:1196:6:Delay22	16	static
+../source/C1_RT1024.c:1219:6:Delay21	16	static
+../source/C1_RT1024.c:1242:6:Delay20	16	static
+../source/C1_RT1024.c:1265:6:Delay19	16	static
+../source/C1_RT1024.c:1288:6:Delay18	16	static
+../source/C1_RT1024.c:1311:6:Delay17	16	static
+../source/C1_RT1024.c:1334:6:Delay16	16	static
+../source/C1_RT1024.c:1357:6:Delay15	16	static
+../source/C1_RT1024.c:1380:6:Delay14	16	static
+../source/C1_RT1024.c:1403:6:Delay13	16	static
+../source/C1_RT1024.c:1426:6:Delay12	16	static
+../source/C1_RT1024.c:1449:6:fastLoop	4	static
+../source/C1_RT1024.c:1745:6:PIT_IRQHandler	8	static
+../source/C1_RT1024.c:1766:6:faultRead	16	static
+../source/C1_RT1024.c:2254:6:IMDCheck	16	static
+../source/C1_RT1024.c:2435:10:FLOAT2HEX	24	static
+../source/C1_RT1024.c:2441:6:ResetUID	4	static
+../source/C1_RT1024.c:2462:6:display_faults	8	static
+../source/C1_RT1024.c:3543:6:plcerrorcodedisplay	8	static
+../source/C1_RT1024.c:3632:6:offlinecharging	8	static
+../source/C1_RT1024.c:3732:6:RFID_RESET_CONDITION_CHECK	8	static
+../source/C1_RT1024.c:3788:6:RFID_SENSING	184	static
+../source/C1_RT1024.c:3946:6:RFID	8	static
+../source/C1_RT1024.c:4013:6:CONTROL_PERIPHERAL_COMM_ON_VEHICLE_STATE	8	static
+../source/C1_RT1024.c:4115:6:BUZZER_CONTROL_ON_RFID_TAP	8	static
+../source/C1_RT1024.c:4172:6:DISPLAY_PARAMETERS	24	static
+../source/C1_RT1024.c:4338:6:AMT_QTY_BASED_STOP_CHARGE_CONTROL	8	static
+../source/C1_RT1024.c:4431:6:ACCONTACTOROPERATE	8	static
+../source/C1_RT1024.c:4468:6:GUN_DETECT	8	static
+../source/C1_RT1024.c:4560:6:temperatureflagchangefunction	4	static
+../source/C1_RT1024.c:4600:6:PLCResetFunction	8	static
+../source/C1_RT1024.c:4704:6:display_func	16	static
+../source/C1_RT1024.c:4879:6:display_func_maxwell	8	static
+../source/C1_RT1024.c:5038:6:OTHER_DATA_DISPLAY	16	static
+../source/C1_RT1024.c:5204:6:PLC_MODULE_OTHER_DATA_DISPLAY	24	static
+../source/C1_RT1024.c:5332:6:PLC_DISPLAY	8	static
+../source/C1_RT1024.c:5766:6:communication_routine_change	4	static
+../source/C1_RT1024.c:5793:6:charging_duration_print	4	static
+../source/C1_RT1024.c:5828:6:waiting_for_plc_comm	8	static
+../source/C1_RT1024.c:5856:6:RFIDResetTimeout	8	static
+../source/C1_RT1024.c:5880:6:oneminutetimeoutondisconnect	8	static
+../source/C1_RT1024.c:5920:6:rectifier_fault_detection_waittime	8	static
+../source/C1_RT1024.c:5941:6:overcurrent_trip_vehicle_side_manage	16	static
+../source/C1_RT1024.c:6147:6:gun_status_indication	16	static
+../source/C1_RT1024.c:6211:6:evdisconnect_reset	8	static
+../source/C1_RT1024.c:6324:6:hold	4	static
+../source/C1_RT1024.c:6414:6:poll_function	8	static
+../source/C1_RT1024.c:6486:6:SD_Card_Test	8	static
+../source/C1_RT1024.c:6503:6:DATA_LOGGING	20040	static
+../source/C1_RT1024.c:6744:6:PowerLimitfaultDisable	16	static
+../source/C1_RT1024.c:6762:6:AUTO_CHARGE_FUNCTION	4	static
+../source/C1_RT1024.c:6795:6:timeoutCheckforAutocharge	4	static
+../source/C1_RT1024.c:6829:6:system_reboot	8	static
+../source/C1_RT1024.c:6850:6:delay_between_log_display	8	static
+../source/C1_RT1024.c:6861:6:CheckGunWiseModuleWorking	24	static
+../source/C1_RT1024.c:6926:6:CheckModuleWorking	24	static

@@ -1,0 +1,6 @@
+../source/IMD.c:20:6:IMD_interrupt_callback_function	24	static
+../source/IMD.c:34:6:IMD_REQUEST_FUNCTION	24	static
+../source/IMD.c:176:6:IMDfunc	24	static
+../source/IMD.c:384:6:delayfunction_IMD	24	static
+../source/IMD.c:438:6:IMD_message_sequence	8	static
+../source/IMD.c:585:6:IMD_Comm_Test	8	static

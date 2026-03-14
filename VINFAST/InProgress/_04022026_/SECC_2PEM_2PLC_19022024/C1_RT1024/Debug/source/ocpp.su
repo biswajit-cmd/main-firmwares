@@ -1,0 +1,10 @@
+D:\Workspace\Final DC Charger Code R&D\VINFAST\_04022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/core_cm7.h:2165:34:__NVIC_SystemReset	4	static
+D:\Workspace\Final DC Charger Code R&D\VINFAST\_04022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_snvs_lp.h:375:20:SNVS_LP_SRTC_StartTimer	16	static
+D:\Workspace\Final DC Charger Code R&D\VINFAST\_04022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_gpio.h:176:24:GPIO_PinRead	16	static
+D:\Workspace\Final DC Charger Code R&D\VINFAST\_04022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_snvs_hp.h:335:20:SNVS_HP_RTC_StartTimer	16	static
+../source/ocpp.c:92:6:esp32_callback_function	32	static
+../source/ocpp.c:158:6:reset_receive_buffer	16	static
+../source/ocpp.c:164:6:OCPP_COMM	32	static
+../source/ocpp.c:1889:6:ocpprequestframe	48	static
+../source/ocpp.c:2202:6:hardware_fault_reset_ocpp	4	static
+../source/ocpp.c:2256:6:reservation_counter_generate	16	static

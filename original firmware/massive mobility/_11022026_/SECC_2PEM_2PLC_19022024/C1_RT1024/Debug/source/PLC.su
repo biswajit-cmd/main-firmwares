@@ -1,0 +1,17 @@
+D:\Workspace\Final DC Charger Code R&D\montra ev\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_flexcan.h:1703:20:FLEXCAN_DisableMbInterrupts	24	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_gpio.h:176:24:GPIO_PinRead	16	static
+../source/PLC.c:202:6:PLC_CALLBACK_FUNCTION	24	static
+../source/PLC.c:553:6:plc_read	400	static
+../source/PLC.c:1404:6:PLCCommunication	8	static
+../source/PLC.c:1499:6:plc_write	8	static
+../source/PLC.c:1535:6:plc_frame_function	16	static
+../source/PLC.c:1796:6:transmitFunc_plc	8	static
+../source/PLC.c:1857:6:DisablePLCInterrupts	24	static
+../source/PLC.c:1868:6:EVSEInitialize	32	static
+../source/PLC.c:2034:6:isolation_precharge_state_handle	40	static
+../source/PLC.c:2373:6:setMaxVIP	16	static
+../source/PLC.c:2502:6:chargingState	64	static
+../source/PLC.c:6491:6:PLC_transmit_message_func	8	static
+../source/PLC.c:6691:6:checkPLCStatus	8	static
+../source/PLC.c:6771:6:delayfunction_plc	16	static
+../source/PLC.c:6795:6:PLC_RECEIVED_PARAMETER_RESET	4	static

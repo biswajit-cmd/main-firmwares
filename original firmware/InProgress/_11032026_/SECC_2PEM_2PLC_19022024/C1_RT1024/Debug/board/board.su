@@ -1,0 +1,8 @@
+D:\Workspace\Final DC Charger Code R&D\montra ev\other firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/mpu_armv7.h:191:22:ARM_MPU_Enable	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\other firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/mpu_armv7.h:204:22:ARM_MPU_Disable	4	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\other firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_clock.h:1242:24:CLOCK_GetMux	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\other firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_clock.h:1293:24:CLOCK_GetDiv	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\other firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_clock.h:1354:24:CLOCK_GetOscFreq	4	static
+../board/board.c:25:10:BOARD_DebugConsoleSrcFreq	24	static
+../board/board.c:44:6:BOARD_InitDebugConsole	16	static
+../board/board.c:52:6:BOARD_ConfigMPU	48	static

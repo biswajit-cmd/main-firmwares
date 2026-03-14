@@ -1,0 +1,23 @@
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/core_cm7.h:1911:22:__NVIC_EnableIRQ	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/core_cm7.h:2041:22:__NVIC_SetPriority	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common_arm.h:499:24:EnableIRQ	24	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common_arm.h:579:24:DisableGlobalIRQ	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common_arm.h:606:20:EnableGlobalIRQ	24	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_gpio.h:176:24:GPIO_PinRead	16	static
+../source/virtual_com.c:124:6:USB_OTG1_IRQHandler	8	static
+../source/virtual_com.c:129:6:USB_DeviceClockInit	16	static
+../source/virtual_com.c:141:6:USB_DeviceIsrEnable	16	static
+../source/virtual_com.c:169:14:USB_DeviceCdcVcomCallback	48	static
+../source/virtual_com.c:423:14:USB_DeviceCallback	40	static
+../source/virtual_com.c:542:13:CDC_VCOM_BMEnterCritical	16	static
+../source/virtual_com.c:547:13:CDC_VCOM_BMExitCritical	16	static
+../source/virtual_com.c:559:6:APPInit	8	static
+../source/virtual_com.c:595:6:APPTask	16	static
+../source/virtual_com.c:684:6:displayInput	16	static
+../source/virtual_com.c:701:6:inputOperations	48	static
+../source/virtual_com.c:1665:9:intToAscii	16	static
+../source/virtual_com.c:1670:6:display	40	static
+../source/virtual_com.c:1710:6:displaydecimaldata64bit	56	static
+../source/virtual_com.c:1738:6:displaydecimaldata32bit	48	static
+../source/virtual_com.c:1766:6:displaydecimaldata16bit	48	static
+../source/virtual_com.c:1794:6:displaydecimaldata8bit	48	static

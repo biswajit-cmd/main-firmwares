@@ -1,0 +1,8 @@
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/core_cm7.h:2165:34:__NVIC_SystemReset	4	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_snvs_lp.h:375:20:SNVS_LP_SRTC_StartTimer	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_gpio.h:176:24:GPIO_PinRead	16	static
+D:\Workspace\Final DC Charger Code R&D\montra ev\to be tested\_11022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_snvs_hp.h:335:20:SNVS_HP_RTC_StartTimer	16	static
+../source/ocpp.c:44:6:esp32_callback_function	24	static
+../source/ocpp.c:94:6:reset_receive_buffer	16	static
+../source/ocpp.c:100:6:OCPP_COMM	40	static
+../source/ocpp.c:1415:6:ocpprequestframe	48	static

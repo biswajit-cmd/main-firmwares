@@ -1,0 +1,5 @@
+D:\Workspace\Final DC Charger Code R&D\parallel module testing (Belectriq)\_12022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_gpio.h:176:24:GPIO_PinRead	16	static
+../source/energymeter.c:37:7:UInt32_t2Float	24	static
+../source/energymeter.c:64:6:meter_callback_function	24	static
+../source/energymeter.c:78:6:metercommfunc	32	static
+../source/energymeter.c:1645:6:ftoc	160	static

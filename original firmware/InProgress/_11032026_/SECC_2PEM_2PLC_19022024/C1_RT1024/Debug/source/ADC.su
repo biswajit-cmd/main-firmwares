@@ -1,0 +1,2 @@
+D:\Workspace\Final DC Charger Code R&D\montra ev\other firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_adc.h:275:24:ADC_GetChannelConversionValue	16	static
+../source/ADC.c:13:6:read_temperature	32	static

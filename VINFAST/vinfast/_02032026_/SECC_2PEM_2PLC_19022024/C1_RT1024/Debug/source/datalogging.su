@@ -1,0 +1,15 @@
+../source/datalogging.c:154:6:func	16	static
+../source/datalogging.c:161:6:DATA_LOG	10016	static
+../source/datalogging.c:201:6:store_decimal	128	static
+../source/datalogging.c:226:6:store_float	24	static
+../source/datalogging.c:235:6:date_	24	static
+../source/datalogging.c:250:6:time	24	static
+../source/datalogging.c:266:6:transaction_data	24	static
+../source/datalogging.c:309:6:fault_data	8	static
+../source/datalogging.c:323:6:reason_identification	16	static
+../source/datalogging.c:436:6:store_data_in_SDCARD	8	static
+../source/datalogging.c:478:6:VehicleMACID	32	static
+../source/datalogging.c:504:6:TransactionID	32	static
+../source/datalogging.c:563:6:MeterValue	24	static
+../source/datalogging.c:620:6:Cost	24	static
+../source/datalogging.c:667:6:findlen	24	static

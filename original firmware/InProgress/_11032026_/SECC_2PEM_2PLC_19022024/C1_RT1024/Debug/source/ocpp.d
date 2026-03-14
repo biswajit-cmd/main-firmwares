@@ -1,0 +1,66 @@
+source/ocpp.o source/ocpp.d: ../source/ocpp.c ../source/FLOAT2BYTE.h \
+ ../source/ocpp.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_lpuart.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\device/fsl_device_registers.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\device/MIMXRT1024.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/core_cm7.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/cmsis_version.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/cmsis_compiler.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/cmsis_gcc.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/mpu_armv7.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/cachel1_armv7.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\device/system_MIMXRT1024.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\device/MIMXRT1024_features.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common_arm.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_clock.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\board/peripherals.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_snvs_lp.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_clock.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_pit.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_lpspi.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_flexcan.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_gpio.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_adc.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_wdog.h \
+ D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_snvs_hp.h \
+ ../source/modbus.h ../source/plc.h ../source/Tonhe.h ../source/delay.h \
+ ../source/PLC.h ../source/RFID.h ../source/CAN.h ../source/ADC.h \
+ ../source/HMI.h
+../source/FLOAT2BYTE.h:
+../source/ocpp.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_lpuart.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\device/fsl_device_registers.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\device/MIMXRT1024.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/core_cm7.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/cmsis_version.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/cmsis_compiler.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/cmsis_gcc.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/mpu_armv7.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\CMSIS/cachel1_armv7.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\device/system_MIMXRT1024.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\device/MIMXRT1024_features.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common_arm.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_clock.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\board/peripherals.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_common.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_snvs_lp.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_clock.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_pit.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_lpspi.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_flexcan.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_gpio.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_adc.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_wdog.h:
+D:\Workspace\Final\ DC\ Charger\ Code\ R&D\montra\ ev\other\ firmware\_11032026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_snvs_hp.h:
+../source/modbus.h:
+../source/plc.h:
+../source/Tonhe.h:
+../source/delay.h:
+../source/PLC.h:
+../source/RFID.h:
+../source/CAN.h:
+../source/ADC.h:
+../source/HMI.h:

@@ -1,0 +1,17 @@
+D:\Workspace\Final DC Charger Code R&D\parallel module testing (Belectriq)\_12022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_flexcan.h:1703:20:FLEXCAN_DisableMbInterrupts	24	static
+D:\Workspace\Final DC Charger Code R&D\parallel module testing (Belectriq)\_12022026_\SECC_2PEM_2PLC_19022024\C1_RT1024\drivers/fsl_gpio.h:176:24:GPIO_PinRead	16	static
+../source/PLC.c:202:6:PLC_CALLBACK_FUNCTION	24	static
+../source/PLC.c:554:6:plc_read	400	static
+../source/PLC.c:1340:6:PLCCommunication	8	static
+../source/PLC.c:1435:6:plc_write	8	static
+../source/PLC.c:1471:6:plc_frame_function	16	static
+../source/PLC.c:1732:6:transmitFunc_plc	8	static
+../source/PLC.c:1793:6:DisablePLCInterrupts	24	static
+../source/PLC.c:1804:6:EVSEInitialize	32	static
+../source/PLC.c:1970:6:isolation_precharge_state_handle	40	static
+../source/PLC.c:2301:6:setMaxVIP	16	static
+../source/PLC.c:2430:6:chargingState	120	static
+../source/PLC.c:6682:6:PLC_transmit_message_func	8	static
+../source/PLC.c:6882:6:checkPLCStatus	8	static
+../source/PLC.c:6962:6:delayfunction_plc	16	static
+../source/PLC.c:6986:6:PLC_RECEIVED_PARAMETER_RESET	4	static

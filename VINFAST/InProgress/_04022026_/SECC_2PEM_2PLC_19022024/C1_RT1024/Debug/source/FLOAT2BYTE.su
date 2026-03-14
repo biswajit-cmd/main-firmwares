@@ -1,0 +1,7 @@
+../source/FLOAT2BYTE.c:23:10:convertFloatToHexString	40	static
+../source/FLOAT2BYTE.c:35:6:convertbinarytohex	56	static
+../source/FLOAT2BYTE.c:52:6:binaryfunctionformantisa	32	static
+../source/FLOAT2BYTE.c:62:6:signfunction	16	static
+../source/FLOAT2BYTE.c:70:9:calculateexponent	24	static
+../source/FLOAT2BYTE.c:79:6:binaryfunctionforexponent	16	static
+../source/FLOAT2BYTE.c:89:6:calculate_CRC	32	static
